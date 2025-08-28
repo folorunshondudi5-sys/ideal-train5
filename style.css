@@ -1,0 +1,25 @@
+body{
+    background-color: aquamarine;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    border: 5px groove powderblue;
+}
+h1{
+    color: royalblue;
+    font-size: larger;
+}
+p{
+    color: saddlebrown;
+    font-size:larger;
+}
+button{
+    color: slateblue;
+    background-color: springgreen;
+    padding: 10px 20px;
+    border: 7px dotted blueviolet;
+    cursor: pointer;
+}
+button:hover{
+    background-color: burlywood;
+    color: cornsilk;
+}
